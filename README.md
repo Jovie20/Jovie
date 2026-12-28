@@ -11,5 +11,4 @@ Personal portfolio website showcasing my academic IT projects, systems analysis 
 - Tech stack, tools, and Cisco NetAcad certifications section
 
 ## Built With
-- HTML5, CSS3, and Vanilla JavaScript
 - Hosted on GitHub Pages
