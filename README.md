@@ -9,6 +9,3 @@ Personal portfolio website showcasing my academic IT projects, systems analysis 
 - Responsive single-page layout (`index.html`)
 - Filterable projects grid (Systems & Web, Networking, Java OOP)
 - Tech stack, tools, and Cisco NetAcad certifications section
-
-## Built With
-- Hosted on GitHub Pages
